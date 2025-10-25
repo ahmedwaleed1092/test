@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "244253828023",
+    "project_id": "teast-61f0d",
+    "storage_bucket": "teast-61f0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244253828023:android:5e70e4ef46b1d7e197fe32",
+        "android_client_info": {
+          "package_name": "com.example.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc_eeWXipsTU4iGHKvB7uaCL5-3FPPIqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
