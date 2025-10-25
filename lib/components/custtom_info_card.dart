@@ -10,7 +10,7 @@ class CustomInfoCard extends StatelessWidget {
     required this.title,
     required this.subtitle,
     this.icon = Icons.info,
-    this.backgroundColor = Colors.white,
+    this.backgroundColor = const Color.fromARGB(255, 233, 231, 231),
     super.key,
   });
 
